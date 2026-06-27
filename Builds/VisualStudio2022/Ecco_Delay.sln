@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio Version 17
+
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Ecco_Delay - Standalone Plugin", "Ecco_Delay_StandalonePlugin.vcxproj", "{EB8010AB-759F-0B5E-B799-458C64360EBE}"
+	ProjectSection(ProjectDependencies) = postProject
+		{ACED5DA3-B47B-8FD3-7D0B-F3E47C657CBE} = {ACED5DA3-B47B-8FD3-7D0B-F3E47C657CBE}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Ecco_Delay - VST3", "Ecco_Delay_VST3.vcxproj", "{4C16A6AD-CA7A-FCED-ABE2-F7AEDFDA4063}"
+	ProjectSection(ProjectDependencies) = postProject
+		{ACED5DA3-B47B-8FD3-7D0B-F3E47C657CBE} = {ACED5DA3-B47B-8FD3-7D0B-F3E47C657CBE}
+		{A2C01A0C-2193-8C32-C6A7-F11440C32745} = {A2C01A0C-2193-8C32-C6A7-F11440C32745}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Ecco_Delay - Shared Code", "Ecco_Delay_SharedCode.vcxproj", "{ACED5DA3-B47B-8FD3-7D0B-F3E47C657CBE}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Ecco_Delay - VST3 Manifest Helper", "Ecco_Delay_VST3ManifestHelper.vcxproj", "{A2C01A0C-2193-8C32-C6A7-F11440C32745}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4C16A6AD-CA7A-FCED-ABE2-F7AEDFDA4063}.Debug|x64.ActiveCfg = Debug|x64
+		{4C16A6AD-CA7A-FCED-ABE2-F7AEDFDA4063}.Debug|x64.Build.0 = Debug|x64
+		{4C16A6AD-CA7A-FCED-ABE2-F7AEDFDA4063}.Release|x64.ActiveCfg = Release|x64
+		{4C16A6AD-CA7A-FCED-ABE2-F7AEDFDA4063}.Release|x64.Build.0 = Release|x64
+		{EB8010AB-759F-0B5E-B799-458C64360EBE}.Debug|x64.ActiveCfg = Debug|x64
+		{EB8010AB-759F-0B5E-B799-458C64360EBE}.Debug|x64.Build.0 = Debug|x64
+		{EB8010AB-759F-0B5E-B799-458C64360EBE}.Release|x64.ActiveCfg = Release|x64
+		{EB8010AB-759F-0B5E-B799-458C64360EBE}.Release|x64.Build.0 = Release|x64
+		{ACED5DA3-B47B-8FD3-7D0B-F3E47C657CBE}.Debug|x64.ActiveCfg = Debug|x64
+		{ACED5DA3-B47B-8FD3-7D0B-F3E47C657CBE}.Debug|x64.Build.0 = Debug|x64
+		{ACED5DA3-B47B-8FD3-7D0B-F3E47C657CBE}.Release|x64.ActiveCfg = Release|x64
+		{ACED5DA3-B47B-8FD3-7D0B-F3E47C657CBE}.Release|x64.Build.0 = Release|x64
+		{A2C01A0C-2193-8C32-C6A7-F11440C32745}.Debug|x64.ActiveCfg = Debug|Win32
+		{A2C01A0C-2193-8C32-C6A7-F11440C32745}.Debug|x64.Build.0 = Debug|Win32
+		{A2C01A0C-2193-8C32-C6A7-F11440C32745}.Release|x64.ActiveCfg = Release|Win32
+		{A2C01A0C-2193-8C32-C6A7-F11440C32745}.Release|x64.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
